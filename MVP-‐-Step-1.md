@@ -3,3 +3,9 @@
 * Set up java project
 * Include Simple2D library in project as .jar file
 * Draw rectangle on screen
+
+
+## MVP - State
+* Window opens in the center of the screen
+* White background
+* Black rectangle in the center of the window
