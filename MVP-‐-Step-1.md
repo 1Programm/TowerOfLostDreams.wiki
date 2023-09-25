@@ -13,4 +13,4 @@
 
 
 ***
-[Next Page](https://github.com/1Programm/TowerOfLostDreams/wiki/MVP-%E2%80%90-Step-2)
+[Next Page](MVP-%E2%80%90-Step-2)
