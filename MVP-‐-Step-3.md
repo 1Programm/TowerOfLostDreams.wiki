@@ -8,7 +8,7 @@
 ## MVP - State
 
 * The black grid from last MVP is gone
-* Images and some kind of TileMap can be loaded into the program
+* Images and data for some kind of a TileMap can be loaded into the program
 * The TileMap is being drawn in the background
 
 
