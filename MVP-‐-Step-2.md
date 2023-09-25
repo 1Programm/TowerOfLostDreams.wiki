@@ -4,7 +4,7 @@
 * (Camera locked): Camera moves towards player (Free camera): Mouse cursor on edges of the screen move the view
 * Draw grid for visualization
 
-# MVP State
+## MVP State
 
 * A black rectangle can be moved towards a point by clicking with the mouse
 * Two modes for the camera exist:
