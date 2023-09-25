@@ -7,9 +7,9 @@
 # MVP State
 
 * A black rectangle can be moved towards a point by clicking with the mouse
-* Two modes for the camera exist
-* * _**Locked**_: Camera moves with a certain speed towards the player where the speed increases with the distance to the player
-* * _**Free**_  : Camera can be moved separately to the player position by positioning the cursor at the edges of the screen
+* Two modes for the camera exist:
+* _**Locked**_: Camera moves with a certain speed towards the player where the speed increases with the distance to the player
+* _**Free**_  : Camera can be moved separately to the player position by positioning the cursor at the edges of the screen
 * A black grid is drawn in the background so the movement of the camera can be seen
 
 
