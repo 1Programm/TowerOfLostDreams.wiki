@@ -8,4 +8,4 @@
 
 ***
 [Previous Page](MVP-%E2%80%90-Step-1) &nbsp;&nbsp;&nbsp; [Next Page](MVP-%E2%80%90-Step-3)<br>
-<div style='text-align: left;'>A</div><div style='text-align: right;'>B</div>
+<span style='text-align: left;'>A</span><span style='text-align: right;'>B</span>
