@@ -9,4 +9,4 @@
 ***
 [Previous Page](MVP-%E2%80%90-Step-1) &nbsp;&nbsp;&nbsp; [Next Page](MVP-%E2%80%90-Step-3)<br>
 <span>A</span><span align=right>B</span>
-<p>A</p><p align=right>B</p>
+<a href="MVP-%E2%80%90-Step-1">A</a><a href="MVP-%E2%80%90-Step-3" align=right>B</a>
