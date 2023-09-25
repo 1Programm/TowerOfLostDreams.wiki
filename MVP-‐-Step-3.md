@@ -1,10 +1,15 @@
 # Step 3
 
-* import images
-* import sprite sheets
-* import tile map
-* draw tile map
+* Import images
+* Import sprite sheets
+* Import tile map
+* Draw tile map
 
+## MVP - State
+
+* The black grid from last MVP is gone
+* Images and some kind of TileMap can be loaded into the program
+* The TileMap is being drawn in the background
 
 
 ***
